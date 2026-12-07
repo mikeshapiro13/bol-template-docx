@@ -34,11 +34,11 @@ watch(selectedCatalog, (newCatalog) => {
 const formData = ref({
   date: new Date().toISOString().split('T')[0],
   shipFrom: {
-    name: 'MAS',
-    address: '2404 NW 32ND ST',
-    city: 'BOCA RATON',
-    state: 'FL',
-    zip: '33431'
+    name: '',
+    address: '',
+    city: '',
+    state: '',
+    zip: ''
   },
   shipTo: {
     name: '',
