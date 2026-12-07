@@ -236,6 +236,14 @@ export const productCatalogs = {
         { code: '4060487', description: 'Electrolit Zero Strawberry-Banana 12oz Multipack', canUpc: '887725002195', caseUpc: '10887725002192', quantity: '', casesPerPallet: 70 },
         { code: '4060453', description: 'Electrolit Strawberry Kiwi 12oz Multipack', canUpc: '887725002164', caseUpc: '10887725002161', quantity: '', casesPerPallet: 70 },
     ],
+    'Big Hug': [
+        // Big Hug 16oz with Sports Cap (24 Pack) (63 cases per pallet)
+        { code: '012263', description: 'Big Hug 24/16oz Orange', canUpc: '074806001585', caseUpc: '074806011584', quantity: '', casesPerPallet: 63 },
+        { code: '012363', description: 'Big Hug 24/16oz Grape', canUpc: '074806001592', caseUpc: '074806011591', quantity: '', casesPerPallet: 63 },
+        { code: '012663', description: 'Big Hug 24/16oz Punch', canUpc: '074806001608', caseUpc: '074806011607', quantity: '', casesPerPallet: 63 },
+        { code: '012763', description: 'Big Hug 24/16oz Blue Raspberry', canUpc: '074806001615', caseUpc: '074806011614', quantity: '', casesPerPallet: 63 },
+        { code: '012863', description: 'Big Hug 24/16oz Kiwi Strawberry', canUpc: '074806001622', caseUpc: '074806011621', quantity: '', casesPerPallet: 63 },
+    ],
     'Coca-Cola': [
         // 12oz Cans Sparkling (2/12 Packs) (8/13/104)
         { code: '115583', description: 'Coca-Cola', canUpc: '', caseUpc: '', quantity: '', casesPerPallet: 104 },

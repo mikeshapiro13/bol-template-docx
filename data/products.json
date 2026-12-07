@@ -1743,5 +1743,42 @@
       "caseUpc": "10887725002161",
       "casesPerPallet": 70
     }
+  ],
+  "Big Hug": [
+    {
+      "code": "012263",
+      "description": "Big Hug 24/16oz Orange",
+      "canUpc": "074806001585",
+      "caseUpc": "074806011584",
+      "casesPerPallet": 63
+    },
+    {
+      "code": "012363",
+      "description": "Big Hug 24/16oz Grape",
+      "canUpc": "074806001592",
+      "caseUpc": "074806011591",
+      "casesPerPallet": 63
+    },
+    {
+      "code": "012663",
+      "description": "Big Hug 24/16oz Punch",
+      "canUpc": "074806001608",
+      "caseUpc": "074806011607",
+      "casesPerPallet": 63
+    },
+    {
+      "code": "012763",
+      "description": "Big Hug 24/16oz Blue Raspberry",
+      "canUpc": "074806001615",
+      "caseUpc": "074806011614",
+      "casesPerPallet": 63
+    },
+    {
+      "code": "012863",
+      "description": "Big Hug 24/16oz Kiwi Strawberry",
+      "canUpc": "074806001622",
+      "caseUpc": "074806011621",
+      "casesPerPallet": 63
+    }
   ]
 }
