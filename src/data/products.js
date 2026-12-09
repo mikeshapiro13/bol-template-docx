@@ -244,6 +244,23 @@ export const productCatalogs = {
         { code: '012763', description: 'Big Hug 24/16oz Blue Raspberry', canUpc: '074806001615', caseUpc: '074806011614', quantity: '', casesPerPallet: 63 },
         { code: '012863', description: 'Big Hug 24/16oz Kiwi Strawberry', canUpc: '074806001622', caseUpc: '074806011621', quantity: '', casesPerPallet: 63 },
     ],
+    'Juicy Juice': [
+        // Juicy Juice 64oz PET (8 Pack) (65 cases per pallet)
+        { code: '64140', description: 'Juicy Juice Apple Raspberry 64oz', canUpc: '889497641503', caseUpc: '10889497641401', quantity: '', casesPerPallet: 65 },
+        { code: '00824', description: 'Juicy Juice Apple 64oz', canUpc: '889497008245', caseUpc: '10889497008242', quantity: '', casesPerPallet: 65 },
+        { code: '00823', description: 'Juicy Juice Berry 64oz', canUpc: '889497008238', caseUpc: '10889497008235', quantity: '', casesPerPallet: 65 },
+        { code: '00821', description: 'Juicy Juice Cherry 64oz', canUpc: '889497008214', caseUpc: '10889497008211', quantity: '', casesPerPallet: 65 },
+        { code: '00822', description: 'Juicy Juice Grape 64oz', canUpc: '889497008221', caseUpc: '10889497008228', quantity: '', casesPerPallet: 65 },
+        { code: '57763', description: 'Juicy Juice Kiwi Strawberry 64oz', canUpc: '889497503818', caseUpc: '10889497577632', quantity: '', casesPerPallet: 65 },
+        { code: '85697', description: 'Juicy Juice Mango 64oz', canUpc: '889497118883', caseUpc: '10889497856973', quantity: '', casesPerPallet: 65 },
+        { code: '29890', description: 'Juicy Juice Orange Tangerine 64oz', canUpc: '889497295058', caseUpc: '10889497298902', quantity: '', casesPerPallet: 65 },
+        { code: '00820', description: 'Juicy Juice Punch 64oz', canUpc: '889497008207', caseUpc: '10889497008204', quantity: '', casesPerPallet: 65 },
+        { code: '04437', description: 'Juicy Juice Strawberry Banana 64oz', canUpc: '889497439704', caseUpc: '10889497044370', quantity: '', casesPerPallet: 65 },
+        { code: '29671', description: 'Juicy Juice Tropical 64oz', canUpc: '889497567148', caseUpc: '10889497296717', quantity: '', casesPerPallet: 65 },
+        { code: '10826', description: 'Juicy Juice White Grape 64oz', canUpc: '889497108365', caseUpc: '10889497108263', quantity: '', casesPerPallet: 65 },
+        { code: '00016', description: 'Juicy Juice Peach Apple 64oz', canUpc: '889497000164', caseUpc: '10889497000161', quantity: '', casesPerPallet: 65 },
+        { code: '00017', description: 'Juicy Juice Strawberry Watermelon 64oz', canUpc: '889497000171', caseUpc: '10889497000178', quantity: '', casesPerPallet: 65 },
+    ],
     'Coca-Cola': [
         // 12oz Cans Sparkling (2/12 Packs) (8/13/104)
         { code: '115583', description: 'Coca-Cola', canUpc: '', caseUpc: '', quantity: '', casesPerPallet: 104 },
